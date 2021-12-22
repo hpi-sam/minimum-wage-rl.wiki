@@ -6,7 +6,7 @@
 
 **Master Thesis**: Akshay Gudi
 
-**Advisor**: [Prof. Holger Giese](https://hpi.de/giese/people/prof-dr-holger-giese.html), 
+**Advisor**: [Prof. Holger Giese](https://hpi.de/giese/people/prof-dr-holger-giese.html)
 
 **Co-Advisors**: [Christian Adriano-HPI](https://hpi.de/giese/people/christian-medeiros-adriano.html) 
 , Frank Feinbube-SAP
